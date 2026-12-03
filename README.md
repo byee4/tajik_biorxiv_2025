@@ -22,17 +22,17 @@ BioID, GSEA, eCLIP/RNA-seq integration and ENCODE comparisons were done by co-au
 | [GSE343040](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE343040) | SuperSeries (public 2026-12-01) |
 | [GSE283986](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE283986) | THP-1 shG3BP1 vs shScramble RNA-seq (co-authors) |
 | [GSE343039](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE343039) | THP-1 G3Ib vs DMSO RNA-seq (co-authors; not in the preprint) |
-| none | G3BP1 eCLIP (this code). Not in GSE343040; see below |
+| [GSE284260](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE284260) | G3BP1 eCLIP, THP-1 and primary AML (this code). Embargoed as of 2026-12-02; not in GSE343040 |
 
-The preprint gives no accession numbers. A GEO submission sheet for the eCLIP data (20 libraries, 4 processed
-files) was prepared in January 2025, but no public GEO series holds it.
+The preprint gives no accession numbers. The eCLIP data (20 libraries, 4 processed files; submission sheet
+`permanent_data/GEO/eclip_info_amanda_AT_BY.xlsx`) were submitted as GSE284260, which is under embargo.
 
 eCLIP datasets on TSCC:
 
 | Dataset | Raw FASTQs | Processed (Skipper) | In GEO |
 |---|---|---|---|
-| THP-1 untreated (UT-A/B) and heat shock (HS-A/B), IP + size-matched input, 2 reps each | `/tscc/projects/ps-yeolab4/seqdata/20230828_emilytsao_steven_linked/ET_{IP,IN}_{UT,HS}-{A,B}_*_R{1,2}_001.fastq.gz` | `/tscc/projects/ps-yeolab5/rbp-portal/yeo-group/eclip/Skipper/bb63a25/eric_amanda_g3bp1_20230724/output/` (`reproducible_enriched_windows/G3BP1_{UT,HS}.reproducible_enriched_windows.tsv.gz`) | No |
-| Primary AML (patients 09, 13, 16) control (crt) and heat shock (HS), IP + input, 3 reps each | `/tscc/projects/ps-yeolab4/seqdata/20240823_Orel_Danielle_Jack/{09,13,16}{crt,HS}_{IP,IN}_*` | Original run output (`/tscc/projects/ps-yeolab5/rbp-portal/user_data/<user>/g3bp1_aml_30-08-2024-13-03-01/`) no longer exists; only its md5s survive in `permanent_data/GEO/processed_checksums.txt` | No |
+| THP-1 untreated (UT-A/B) and heat shock (HS-A/B), IP + size-matched input, 2 reps each | `/tscc/projects/ps-yeolab4/seqdata/20230828_emilytsao_steven_linked/ET_{IP,IN}_{UT,HS}-{A,B}_*_R{1,2}_001.fastq.gz` | `/tscc/projects/ps-yeolab5/rbp-portal/yeo-group/eclip/Skipper/bb63a25/eric_amanda_g3bp1_20230724/output/` (`reproducible_enriched_windows/G3BP1_{UT,HS}.reproducible_enriched_windows.tsv.gz`) | GSE284260 (embargoed) |
+| Primary AML (patients 09, 13, 16) control (crt) and heat shock (HS), IP + input, 3 reps each | `/tscc/projects/ps-yeolab4/seqdata/20240823_Orel_Danielle_Jack/{09,13,16}{crt,HS}_{IP,IN}_*` | Original run output (`/tscc/projects/ps-yeolab5/rbp-portal/user_data/<user>/g3bp1_aml_30-08-2024-13-03-01/`) no longer exists; only its md5s survive in `permanent_data/GEO/processed_checksums.txt` | GSE284260 (embargoed) |
 
 ## Contents
 
