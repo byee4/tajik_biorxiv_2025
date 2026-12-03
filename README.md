@@ -42,7 +42,7 @@ eCLIP datasets on TSCC:
 | File | What it does | Feeds |
 |---|---|---|
 | `eclip_skipper/01_thp1/manifest.csv` | Skipper (YeoLab/skipper commit `bb63a25`) manifest for THP-1 G3BP1 eCLIP: experiments `G3BP1_UT` and `G3BP1_HS`, 2 IP + 2 input each, InvRiL19 adapters, R1 only. This is the manifest as run on 2023-08-31 (`output/manifest_orig.csv`) | `G3BP1_{UT,HS}.reproducible_enriched_windows.tsv.gz` (md5 matches the GEO-prepared checksums and the GSE284260 files); Fig 5G; the "10.7-fold increase in 3'UTR association" (Results); THP-1 bound gene sets used in Fig 5H-J, Fig 6G, Supplementary Fig S6A-C, S8E-F (co-author analyses of these files) |
-| `eclip_skipper/02_primary_aml/g3bp1_aml-csv` | Skipper manifest for primary AML G3BP1 eCLIP: experiments `HS-30-08-2024-13-02-32` and `CTRL-30-08-2024-13-02-32` (samples `HS`, `CTRL`; Skipper output files are named by experiment and were renamed to `HS.`/`CTRL.` for GEO), 3 IP + 3 input each (patients 16, 13, 09), InvRiL19 input / InvRNA1 IP adapters, R1 only | `HS.` and `CTRL.reproducible_enriched_windows.tsv.gz` (GSE284260 files; md5 matches the checksums of this run's GEO links); Supplementary Fig S7A-F (probable) |
+| `eclip_skipper/02_primary_aml/g3bp1_aml-csv` | Skipper manifest for primary AML G3BP1 eCLIP: experiments `HS-30-08-2024-13-02-32` and `CTRL-30-08-2024-13-02-32` (samples `HS`, `CTRL`; Skipper output files are named by experiment and were renamed to `HS.`/`CTRL.` for GEO), 3 IP + 3 input each (patients 16, 13, 09), InvRiL19 input / InvRNA1 IP adapters, R1 only | `HS.` and `CTRL.reproducible_enriched_windows.tsv.gz` (GSE284260 files; md5 matches the checksums of this run's GEO links); Supplementary Fig S7A (confirmed: genes with a `p_max` < 0.05 window, by top feature type, give Control 3'UTR 898 / CDS 3,692 / 5'UTR 478 / other 1,128 and Heat Shock 1,037 / 2,111 / 284 / 609, matching the bar heights); S7B-F (co-author analyses of these files with the AML knockdown RNA-seq) |
 | `eclip_skipper/02_primary_aml/g3bp1_aml_30-08-2024-13-03-01.job` | Skipper run configuration for the primary AML run (Skipper 1.99.0, rbp-portal job of 2024-08-30): ENCODE4 protocol, GENCODE v38 partition, STAR `star_2_7_gencode40_sjdb` index, UMI 10 nt, informative read 1, input overdispersion | as above |
 
 ### Links to the paper
@@ -60,7 +60,9 @@ eCLIP datasets on TSCC:
 - Methods: "In summary, Skewer was used to trim reads of adapters". THP-1 trim logs give skewer v0.2.2.
 - Methods: "IP reads were then compared to size-matched input peaks to calculate enrichment of signal above input
   control (qmax < 0.05)". The Supplementary Fig S7 legend says "Significant RNA interactors were selected at P-max
-  <0.05"; the 10.7-fold value is reproduced with `q_max`, so "P-max" in the legend is probably a typo for q-max.
+  <0.05". That is correct for the primary AML panels: S7A is reproduced with `p_max` < 0.05 (with `q_max` < 0.05
+  only 3 Control and 0 Heat Shock windows pass). The THP-1 10.7-fold value is reproduced with `q_max`, as the
+  Methods state.
 - Methods: "Reads were processed using the eCLIP processing pipeline for paired-end data". Both manifests list only
   the R1 FASTQ and Skipper uses read 1 as the informative read (single-end processing of paired-end sequencing).
 
