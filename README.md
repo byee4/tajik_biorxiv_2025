@@ -25,7 +25,10 @@ BioID, GSEA, eCLIP/RNA-seq integration and ENCODE comparisons were done by co-au
 | [GSE284260](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE284260) | G3BP1 eCLIP, THP-1 and primary AML (this code). Embargoed as of 2026-12-02; not in GSE343040 |
 
 The preprint gives no accession numbers. The eCLIP data (20 libraries, 4 processed files; submission sheet
-`permanent_data/GEO/eclip_info_amanda_AT_BY.xlsx`) were submitted as GSE284260, which is under embargo.
+`permanent_data/GEO/eclip_info_amanda_AT_BY.xlsx`) were submitted as GSE284260 (submitted 2024-12-13, private until 2028-12-13). Its reviewer record lists the 20
+libraries of the submission sheet (GSM8681128-GSM8681147, THP-1 `G3BP1_{UT,HS}` and primary AML `AML_{CTRL,HS}`) and
+the four processed files `GSE284260_{G3BP1_UT,G3BP1_HS,CTRL,HS}.reproducible_enriched_windows.tsv.gz`. The files
+themselves cannot be downloaded with reviewer access outside a browser, so their md5s were not compared.
 
 eCLIP datasets on TSCC:
 
